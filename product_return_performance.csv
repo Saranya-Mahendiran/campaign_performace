@@ -1,0 +1,9 @@
+product_id,product_name,category,unit_price,units_sold,sales_orders,gross_revenue,return_count,return_rate_per_order,return_rate_per_unit_approx
+P001,Wireless Headphones,Electronics,89.99,453,233,40765.47,25,0.1073,0.0552
+P002,Running Shoes,Apparel,74.99,424,209,31795.76,23,0.11,0.0542
+P003,Coffee Maker,Home,59.99,468,239,28075.32,21,0.0879,0.0449
+P004,Fitness Tracker,Electronics,119.99,451,229,54115.49,29,0.1266,0.0643
+P005,Backpack,Accessories,44.99,493,240,22180.07,12,0.05,0.0243
+P006,Yoga Mat,Fitness,29.99,397,201,11906.029999999999,10,0.0498,0.0252
+P007,Winter Jacket,Apparel,129.99,442,226,57455.58,49,0.2168,0.1109
+P008,Blender,Home,69.99,439,223,30725.609999999997,18,0.0807,0.041

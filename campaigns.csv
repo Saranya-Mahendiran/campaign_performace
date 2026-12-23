@@ -1,0 +1,7 @@
+campaign_id,campaign_name,channel,spend
+C001,Spring Search,Search,18000
+C002,Social Discovery,Social,15000
+C003,Email Loyalty,Email,6000
+C004,Display Awareness,Display,12000
+C005,Holiday Retargeting,Retargeting,10000
+C006,Video Launch,Video,14000

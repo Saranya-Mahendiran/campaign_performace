@@ -1,0 +1,7 @@
+campaign_id,orders,revenue,units_sold,campaign_name,channel,spend,roas,revenue_minus_spend
+C003,336,50378.32,668,Email Loyalty,Email,6000,8.4,44378.32
+C005,315,48903.73,627,Holiday Retargeting,Retargeting,10000,4.89,38903.73
+C001,423,65286.65,835,Spring Search,Search,18000,3.63,47286.65
+C002,349,53763.090000000004,691,Social Discovery,Social,15000,3.58,38763.09
+C004,193,29426.16,384,Display Awareness,Display,12000,2.45,17426.16
+C006,184,29261.38,362,Video Launch,Video,14000,2.09,15261.38
